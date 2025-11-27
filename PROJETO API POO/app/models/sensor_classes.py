@@ -52,5 +52,4 @@ class SensorQualidadeAr(Sensor):
             return "Qualidade do ar BOA"
         elif valor <= 150:
             return "Qualidade do ar MODERADA"
-        elif valor <= 200:
-            return "Qualidade do ar RUIM"
+        return "Qualidade do ar RUIM"
